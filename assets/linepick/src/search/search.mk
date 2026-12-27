@@ -11,7 +11,7 @@ export Find(a: &Arena, input: str into a, pattern: str): OutOfMemory!List[Hit] f
     for line in input.Lines() {
         number += 1
         if line.Has(pattern) {
-            try hits.Push(Hit(number: number, line: line))
+            try hits.Push(Hit(number, line))
         }
     }
     return hits
