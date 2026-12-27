@@ -1,5 +1,7 @@
 # Mk language skill
 
+![Agent MK Skill](assets/agent-mk-skill.jpg)
+
 Instructions for a coding agent that writes, builds, tests, and debugs programs in [Mk](https://github.com/zerodayokay/Mk-Lang).
 
 This copy covers Mk 0.16.0, upstream commit [b8fe652](https://github.com/zerodayokay/Mk-Lang/tree/b8fe652fa9153a7ceb4bcf3c7c3aa1e8c32137cd) (tag `v0.16.0`). The worked example needs that compiler. An older `mk` rejects the current spelling.
