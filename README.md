@@ -14,7 +14,7 @@ Clone it where Grok loads user skills:
 git clone https://github.com/SampleBias/mk-skill.git ~/.grok/skills/mk-lang
 ```
 
-Grok reads `SKILL.md` from that directory. Run `/mk-lang`, or ask for Mk code and the skill is selected from its description.
+Grok reads `SKILL.md` from that directory and from nested skill directories. Run `/mk-lang`, or ask for Mk code and the language skill is selected from its description. Run `/ut-mode-mk` for one Mk change that must be implemented, checked, and independently reviewed.
 
 To keep the checkout somewhere else, add its path to `skills.paths` in `~/.grok/config.toml`.
 
@@ -39,6 +39,8 @@ The script copies the package to a temporary directory, then formats, checks, te
 | `references/debugging.md` | Diagnostics and reducing a compiler bug |
 | `assets/linepick/` | The example package |
 | `scripts/check-example.py` | Runs that package against a chosen `mk` |
+| `ut-mode-mk/SKILL.md` | Second skill: the Mk development gate |
+| `ut-mode-mk/references/bad-patterns.md` | Patterns that fail that gate |
 
 ## License
 
